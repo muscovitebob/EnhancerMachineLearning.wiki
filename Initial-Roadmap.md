@@ -1,7 +1,7 @@
 * 01/10/2018	kick off meeting
-** 	read papers
-**	decide on the machine learning models to use
-**	find a dataset to work on
+		* read papers
+		* decide on the machine learning models to use
+		* find a dataset to work on
 * 08/10/2018	second meeting
 * 15/10/2018	present a plan
 **	retrieve the enhancer sequences in FASTA format (using UNIX : BEDTOOLS, bash commands)
